@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("BibliotecaEscolar"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d2882e9f06be4662ea3b328419c470da621e3af"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("BibliotecaEscolar"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("BibliotecaEscolar"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
