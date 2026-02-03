@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AEPBS\\Documents\\BibliotecaEscolar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A237CF9-80D0-4C8E-BD29-BD12603D7FC0}|BibliotecaEscolar\\BibliotecaEscolar.vbproj|c:\\users\\aepbs\\documents\\bibliotecaescolar\\bibliotecaescolar\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5A237CF9-80D0-4C8E-BD29-BD12603D7FC0}|BibliotecaEscolar\\BibliotecaEscolar.vbproj|solutionrelative:bibliotecaescolar\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Projeto]",
+              "DocumentMoniker": "C:\\Users\\AEPBS\\Documents\\BibliotecaEscolar\\BibliotecaEscolar\\Form1.vb",
+              "RelativeDocumentMoniker": "BibliotecaEscolar\\Form1.vb",
+              "ToolTip": "C:\\Users\\AEPBS\\Documents\\BibliotecaEscolar\\BibliotecaEscolar\\Form1.vb [Projeto]",
+              "RelativeToolTip": "BibliotecaEscolar\\Form1.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-03T16:08:05.421Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
